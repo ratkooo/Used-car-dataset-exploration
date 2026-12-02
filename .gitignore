@@ -1,0 +1,24 @@
+# Keep datasets local; obtain the original and regenerate the cleaned file.
+/data/*
+!/data/README.md
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Credentials and machine-specific files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary documents
+~$*
+*.tmp
